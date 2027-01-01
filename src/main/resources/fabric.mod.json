@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "primalbasefinder",
+  "version": "${version}",
+  "name": "PRIMAL BASEFINDER",
+  "environment": "client",
+  "entrypoints": { "client": ["primal.basefinder.BaseFinderClient"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

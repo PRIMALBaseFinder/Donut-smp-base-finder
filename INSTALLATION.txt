@@ -1,0 +1,17 @@
+PRIMAL BASEFINDER 0.1.0 (stage 1, source only, NOT yet compiled or tested)
+
+BUILD ON GITHUB (nothing to install)
+1. Unzip, and upload the contents to a new GitHub repository.
+2. Check that .github/workflows/build.yml is there. Browsers can skip hidden
+   folders; if so, use Add file > Create new file, type that path, paste the text.
+3. Open Actions > build > Run workflow.
+4. Download the artifact primal-basefinder-jar and unzip it.
+   If the run fails, copy the red error lines back into the chat.
+
+BUILD ON YOUR PC: install JDK 21 and Gradle 9.5.0, then run: gradle build
+The JAR is in build/libs.
+
+INSTALL
+Minecraft Java 1.21.11, Fabric Loader 0.19.3 or newer, Fabric API for 1.21.11.
+Put the Fabric API jar and the mod jar (not one ending -sources) in .minecraft/mods
+Press N in game.
