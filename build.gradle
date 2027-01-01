@@ -1,5 +1,6 @@
 plugins { id 'net.fabricmc.fabric-loom-remap' version '1.17-SNAPSHOT' }
-version = '0.1.0'
+version = '0.3.0'
+loom { mixin { useLegacyMixinAp = true; defaultRefmapName = 'primalbasefinder.refmap.json' } }
 group = 'primal.basefinder'
 dependencies {
     minecraft 'com.mojang:minecraft:1.21.11'

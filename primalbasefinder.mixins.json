@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "primal.basefinder.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "primalbasefinder.refmap.json",
+  "client": ["CameraMixin", "EntityMixin", "KeyboardInputMixin", "MinecraftClientMixin", "SimpleOptionAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

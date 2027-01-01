@@ -1,4 +1,4 @@
-PRIMAL BASEFINDER 0.1.0 (stage 1, source only, NOT yet compiled or tested)
+PRIMAL BASEFINDER 0.3.0 (this update has not been compiled or tested)
 
 BUILD ON GITHUB (nothing to install)
 1. Unzip, and upload the contents to a new GitHub repository.
